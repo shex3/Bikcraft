@@ -22,8 +22,8 @@
     gap:1rem;
     grid-template-rows: 440px 250px;
 }
-.img1{
-    grid-column:1/3;
+.imagens img:first-child{
+    grid-column:1/3
 }
 .imagens img{
     border-radius:5px;
