@@ -37,3 +37,20 @@ function ativarPergunta(event){
     pergunta.setAttribute('aria-expanded', 'true')
     resposta.classList.toggle('ativa')
 };
+
+
+const fotos = document.querySelectorAll('.imagens img');
+const imagensContainer = document.querySelector('.imagens')
+
+function galeriaClick(imagem){
+    imagem.addEventListener('click', galeriaTrocar)
+};
+fotos.forEach(galeriaClick);
+
+function galeriaTrocar(event){
+    const infos = event.currentTarget;
+    const media = matchMedia("(min-width: 768px)").matches
+    if(media){
+    imagensContainer.prepend(infos);
+    };
+}

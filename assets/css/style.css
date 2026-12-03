@@ -196,7 +196,9 @@ footer h3{
     .footer-div{
         margin:0 2rem
     }
-
+    footer span{
+        margin-left:2rem
+    }
 }
 
 
